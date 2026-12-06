@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="ru">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
@@ -8,7 +9,8 @@
   <link rel="apple-touch-icon" href="logo.jpg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
+    rel="stylesheet">
   <style>
     :root {
       --bg: #000000;
@@ -129,7 +131,8 @@
       color: #e4e4e7;
     }
 
-    input, textarea {
+    input,
+    textarea {
       width: 100%;
       background: var(--card-bg);
       border: 1px solid var(--card-border);
@@ -141,12 +144,14 @@
       transition: border-color 0.2s, box-shadow 0.2s;
     }
 
-    input:focus, textarea:focus {
+    input:focus,
+    textarea:focus {
       border-color: var(--yellow);
       box-shadow: 0 0 0 3px rgba(234, 230, 103, 0.15);
     }
 
-    input::placeholder, textarea::placeholder {
+    input::placeholder,
+    textarea::placeholder {
       color: #52525b;
       font-size: 14px;
     }
@@ -257,13 +262,17 @@
     }
   </style>
 </head>
+
 <body>
 
   <div class="bg-glow-top"></div>
 
   <main class="container">
     <a href="roles.html" class="back-btn" id="back-btn-link">
-      <svg viewBox="0 0 24 24"><line x1="19" y1="12" x2="5" y2="12"></line><polyline points="12 19 5 12 12 5"></polyline></svg>
+      <svg viewBox="0 0 24 24">
+        <line x1="19" y1="12" x2="5" y2="12"></line>
+        <polyline points="12 19 5 12 12 5"></polyline>
+      </svg>
       Назад к выбору должности
     </a>
 
@@ -300,10 +309,23 @@
         <label>Ссылка на портфолио / работы</label>
         <input type="url" name="portfolio" placeholder="https://drive.google.com/..." required>
         <div class="portfolio-notice">
-          📌 <strong>Важно:</strong> соберите все ваши работы в <strong>одну общую папку</strong> (Google Drive, Яндекс Диск и т.д.) и отправьте <strong>одну ссылку</strong> с открытым доступом. Не прикрепляйте ссылки по отдельности.
+          📌 <strong>Важно:</strong> соберите все ваши работы в <strong>одну общую папку</strong> (Google Drive, Яндекс
+          Диск и т.д.) и отправьте <strong>одну ссылку</strong> с открытым доступом. Не прикрепляйте ссылки по
+          отдельности.
         </div>
       </div>
 
+      <div class="portfolio-notice" style="margin-top: 10px; color: #d93025;">
+        ❌ <strong>НЕ ПРИНИМАЮТСЯ:</strong>
+        школьные олимпиады, сертификаты и грамоты, полученные в младших классах
+      </div>
+
+      <div class="portfolio-notice" style="margin-top: 10px;">
+        🎯 <strong>Соответствие должности:</strong>
+        Содержание портфолио должно непосредственно соответствовать должности,
+        на которую вы подаёте заявку. Прикладывайте только те работы и достижения,
+        которые подтверждают ваши навыки и опыт в выбранном направлении.
+      </div>
       <button type="submit" class="btn-submit" id="submit-btn">Отправить анкету</button>
     </form>
 
@@ -311,22 +333,22 @@
       <h3>Анкета принята! 🎉</h3>
       <p>Остался последний обязательный шаг — вступить в общий чат отбора, чтобы не пропустить результаты и созвоны.</p>
       <a href="https://t.me/+m1yNQAkyLIozZGRi" target="_blank" rel="noopener noreferrer" class="btn-telegram-chat">
-        <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm4.64 6.8c-.15 1.58-.8 5.42-1.13 7.19-.14.75-.42 1-.68 1.03-.58.05-1.02-.38-1.58-.75-.88-.58-1.38-.94-2.23-1.5-.99-.65-.35-1.01.22-1.59.15-.15 2.71-2.48 2.76-2.69a.2.2 0 00-.05-.18c-.06-.05-.14-.03-.21-.02-.09.02-1.49.95-4.22 2.79-.4.27-.76.41-1.08.4-.36-.01-1.04-.2-1.55-.37-.63-.2-1.12-.31-1.08-.66.02-.18.27-.36.74-.55 2.92-1.27 4.86-2.11 5.83-2.51 2.78-1.16 3.35-1.36 3.73-1.36.08 0 .27.02.39.12.1.08.13.19.14.27-.01.06.01.24 0 .38z"/></svg>
+        <svg viewBox="0 0 24 24">
+          <path
+            d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm4.64 6.8c-.15 1.58-.8 5.42-1.13 7.19-.14.75-.42 1-.68 1.03-.58.05-1.02-.38-1.58-.75-.88-.58-1.38-.94-2.23-1.5-.99-.65-.35-1.01.22-1.59.15-.15 2.71-2.48 2.76-2.69a.2.2 0 00-.05-.18c-.06-.05-.14-.03-.21-.02-.09.02-1.49.95-4.22 2.79-.4.27-.76.41-1.08.4-.36-.01-1.04-.2-1.55-.37-.63-.2-1.12-.31-1.08-.66.02-.18.27-.36.74-.55 2.92-1.27 4.86-2.11 5.83-2.51 2.78-1.16 3.35-1.36 3.73-1.36.08 0 .27.02.39.12.1.08.13.19.14.27-.01.06.01.24 0 .38z" />
+        </svg>
         Войти в чат отбора
       </a>
     </div>
   </main>
 
   <script>
-    const SCRIPT_URL = "https://script.google.com/macros/s/AKfycbxSHkwTNu0m_PYrpDUP2_00TnmGYbEXzqy-pGucXobkntGmDgoSDGiPFEE3FGn4kpOP/exec";
+    const SCRIPT_URL = "https://script.google.com/macros/s/AKfycbwkoKF6nzzeYTDBQQJXiWgv8RAbFPGW5A0Gc47I9GQH1AwlYWKuSXg6poSQTqQhyk0Mrg/exec";
 
     const rolesTitles = {
       operator: "Оператор",
-      editor: "Монтажер",
       designer: "Дизайнер",
-      host: "Ведущий",
-      event: "Ивент",
-      photographer: "Фотограф"
+      host: "Ведущий"
     };
 
     const urlParams = new URLSearchParams(window.location.search);
@@ -373,4 +395,5 @@
     });
   </script>
 </body>
+
 </html>
